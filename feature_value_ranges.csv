@@ -1,0 +1,14 @@
+Feature name,Type,Value range
+Category,Integer,0 – 4
+Age,Integer,19 – 77
+Sex,Integer,0 – 1
+ALB,Float,14.9 – 82.2
+ALP,Float,11.3 – 416.6
+ALT,Float,0.9 – 325.3
+AST,Float,10.6 – 324.0
+BIL,Float,0.8 – 254.0
+CHE,Float,1.42 – 16.41
+CHOL,Float,1.43 – 9.67
+CREA,Float,8.0 – 1079.1
+GGT,Float,4.5 – 650.9
+PROT,Float,44.8 – 90.0
